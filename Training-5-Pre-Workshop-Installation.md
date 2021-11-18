@@ -12,20 +12,6 @@ After a lengthy installation process, you will have access to Jupyter notebook f
 
 To enable extensions, go to the Extensions Tab in JupyterLab, (the puzzle piece) and enable extensions. After that it should be as easy as searching and installing.
 
-### Installing Jupytext and JupyterLab Extension
-
-If you want a way to have a paired workflow so that your notebook explorations can be written as a script that you can use for better version control or for use with other programs (like `jupyter-book`, `pandoc` or `codebraid`), you can install `jupytext`. More information can be found [here](https://github.com/mwouts/jupytext).
-
-Once `jupytext` is installed search for `jupytext` in the JupyterLab extensions search engine and install the associated extension. It should ask you to "rebuild." Once that's done, go to the "Commands" Tab and search for jupytext. There should be options available to you to pair you notebook.
-
-### Installing `ipywidgets`
-
-To add interactivity to your notebooks, you can install `ipywidgets` and the associated jupyterlab extension. Before that, though:
-
-Run `pip install ipywidgets` or with conda: `conda install -c conda-forge ipywidgets`
-
-Then install the "jupyter-widgets/jupyterlab-manager" extension from within jupyterlab.
-
 ### Installing the R kernel
 
 Although R has an amazing implementation of dynamic documents in RStudio, you might want to use R in a Jupyter Notebook if you wanted your work to render in Github or for exploration purposes.
