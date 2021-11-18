@@ -1,5 +1,3 @@
-## Troubleshooting
-
 1. > My stata kernel starts, but it keeps dying! What do I do?
 
 This may be due to the stata path not being defined. There will be a file called ```.stata_kernel.conf``` in your home directory:
