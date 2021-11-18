@@ -1,26 +1,5 @@
 
-A repository with resources and instructions for the Jupyter Dynamic Documents presentation at BITSS RT2 2020
 
-Run the notebook in Binder here: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/staaars-plus/transparent-and-reproducible-research.git/HEAD)
-
----
-
-Please check back often for new and updated materials
-
-For a Markdown Cheatsheet, see:
-
-[https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-
-If you have issues installing/configuring, please open up an issue in this GitHub repository
-
-If you have any complaints/praise, please email:
-
-Aleksandr Michuda
-
-[am2497@cornell.edu](mailto:am2497@cornell.edu)
-
----
 
 ## Setting up Jupyter Notebooks/ Jupyter Lab
 
