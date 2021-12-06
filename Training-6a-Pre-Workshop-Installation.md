@@ -14,7 +14,7 @@ Although R has an amazing implementation of dynamic documents in RStudio, you mi
 
 Please go to the [IRkernel installation instructions](https://irkernel.github.io/installation/) to learn how to install it.
 
-### Installing the Stata kernel 
+## Installing the Stata kernel 
 
 Jupyter Notebooks come with so-called "kernels." The kernels are basically the language that will interpret your code. But the beauty of Jupyter notebooks is that they don't need to only have a Python kernel. In fact, for our purposes, a clever guy developed a Stata kernel, that will make our life very easy. The website for the kernel is [here](https://kylebarron.github.io/stata_kernel/). 
 
