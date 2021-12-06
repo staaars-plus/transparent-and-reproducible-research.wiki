@@ -20,7 +20,7 @@ Jupyter Notebooks come with so-called "kernels." The kernels are basically the l
 
 We are going to go through the installation process, but his website has instructions on how to install the stata kernel, as well as some more advanced techniques that would be useful for scientific computing (some of which we will talk about).
 
-### Installing the `stata` kernel in Jupyter 
+### Installing `stata_kernel` in Jupyter 
 
 Go to `Anaconda Navigator` and start a new Jupyter Lab Instance.
 
