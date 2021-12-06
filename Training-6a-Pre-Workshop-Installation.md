@@ -33,7 +33,7 @@ If you get output from the ```pip``` command, you're GREAT!
 If this is your first foray into using a commandline, congratulations, you are now a Hacker(wo)man.
 ![alt text](http://peroty.com/blog/wp-content/uploads/2015/06/HACKERMAN.png "You did it!")
 
-**Note for Windows Users**: Please follow the steps in [https://www.stata.com/automation/#install] to register your Stata with your computer before installing. 
+**Note for Windows Users**: Please follow the steps in [https://www.stata.com/automation/#install](https://www.stata.com/automation/#install) to register your Stata with your computer before installing. 
 
 After this, in the same Anaconda Prompt, you have open now, type:
 
