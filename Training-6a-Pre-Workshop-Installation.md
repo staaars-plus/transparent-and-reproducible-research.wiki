@@ -20,6 +20,19 @@ Jupyter Notebooks come with so-called "kernels." The kernels are basically the l
 
 We are going to go through the installation process, but his website has instructions on how to install the stata kernel, as well as some more advanced techniques that would be useful for scientific computing (some of which we will talk about).
 
+### Installing the `stata` kernel in Jupyter 
+
+Go to `Anaconda Navigator` and start a new Jupyter Lab Instance.
+
+In the first code cell, type:
+
+```
+!pip install stata_kernel
+!python -m stata_kernel.install
+```
+
+### Install `stata_kernel` through command-line
+
 #### Checking if ```pip``` is installed
 
 In order to install the Stata kernel, we need to use ```pip```, a Python program that hosts Python programs (that's so meta). To do this, go to *Anaconda Prompt* (which I mentioned before) and type:
@@ -30,7 +43,8 @@ pip --help
 
 If you get output from the ```pip``` command, you're GREAT!
 
-If this is your first foray into using a commandline, congratulations, you are now a Hacker(wo)man.
+If this is your first foray into using a command-line, congratulations, you are now a HackerPerson.
+
 ![alt text](http://peroty.com/blog/wp-content/uploads/2015/06/HACKERMAN.png "You did it!")
 
 **Note for Windows Users**: Please follow the steps in [https://www.stata.com/automation/#install](https://www.stata.com/automation/#install) to register your Stata with your computer before installing. 
